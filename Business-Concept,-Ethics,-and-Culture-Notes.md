@@ -24,4 +24,5 @@ This page will contains notes of our business concept to be used in the future
 
 3. Maintain and build good partnerships with companies that have their own software so that when testing their product there would be no legal problems.
 
-4. test
+4. Improve pen testing/security testing technology.
+  * Key result: Reduce the amount of time it takes to detect vulnerabilities and cut down on false security alarms both by 20%.
