@@ -5,6 +5,10 @@ This page will contains notes of our business concept to be used in the future
 ## Business Concept Summary
 
 * Our business is software that does security pen testing on all kinds of commercial or personal applications.
+* The application would create virtual machines that allow for precise control of testing all kinds of network environments, interaction between different kinds of software, etc.
+* Our long term goal/mission is to make comprehensive software security testing accessible to all and prevent major security failures that could have been foreseen.
+  * As a question: With the power of modern day computing and AI, what can we do to raise standards across the board(from corporate to open source to single-developer software) for application security?
+* We could integrate recent security vulnerabilities that are widespread and make testing all software for them more easy? This would ensure that modern applications hold up to modern security standards.
 
 ## Ethical Issue
 
