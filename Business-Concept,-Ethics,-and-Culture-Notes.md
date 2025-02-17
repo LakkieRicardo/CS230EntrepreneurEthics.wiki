@@ -16,7 +16,7 @@ This page will contains notes of our business concept to be used in the future
 
 ## High level OKRs
 
-1. 
+1. Establish business as leading pen testing software by working 50 companies with good reviews.
 
 2. 
 
