@@ -22,6 +22,6 @@ This page will contains notes of our business concept to be used in the future
   * Key Result: Host a few events talking about fair use and IP in the coming trimester, with the goal of 100-200 attendees per event.
   * Key Result: Publish a report on what to look out for with the topic of fair use and IP
 
-3. 
+3. Maintain and build good partnerships with companies that have their own software so that when testing their product there would be no legal problems.
 
 4. test
