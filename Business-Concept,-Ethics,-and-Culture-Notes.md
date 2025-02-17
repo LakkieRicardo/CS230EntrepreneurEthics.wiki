@@ -18,7 +18,9 @@ This page will contains notes of our business concept to be used in the future
 
 1. Establish business as leading pen testing software by working 50 companies with good reviews.
 
-2. 
+4. Objective: Promote the importance of fair use and intellectual property (IP) to the tech community
+  * Key Result: Host a few events talking about fair use and IP in the coming trimester, with the goal of 100-200 attendees per event.
+  * Key Result: Publish a report on what to look out for with the topic of fair use and IP
 
 3. 
 
