@@ -16,13 +16,13 @@ This page will contains notes of our business concept to be used in the future
 
 ## High level OKRs
 
-1. Establish business as leading pen testing software by working 50 companies with good reviews.
+1. Establish business as leading pen testing software by working 50 companies with good reviews. (Jordan)
 
-4. Objective: Promote the importance of fair use and intellectual property (IP) to the tech community
+2. Objective: Promote the importance of fair use and intellectual property (IP) to the tech community (Lorenze)
   * Key Result: Host a few events talking about fair use and IP in the coming trimester, with the goal of 100-200 attendees per event.
   * Key Result: Publish a report on what to look out for with the topic of fair use and IP
 
-3. Maintain and build good partnerships with companies that have their own software so that when testing their product there would be no legal problems.
+3. Maintain and build good partnerships with companies that have their own software so that when testing their product there would be no legal problems. (Gabe)
 
-4. Improve pen testing/security testing technology.
+4. Improve pen testing/security testing technology. (Diego)
   * Key result: Reduce the amount of time it takes to detect vulnerabilities and cut down on false security alarms both by 20%.
