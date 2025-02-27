@@ -23,6 +23,7 @@ This page will contains notes of our business concept to be used in the future
   * Key Result: Publish a report on what to look out for with the topic of fair use and IP
 
 3. Maintain and build good partnerships with companies that have their own software so that when testing their product there would be no legal problems. (Gabe)
+  * Key Result: To enable the company to be able to work with other company's software without risking legal trouble.
 
 4. Improve pen testing/security testing technology. (Diego)
   * Key result: Reduce the amount of time it takes to detect vulnerabilities and cut down on false security alarms both by 20%.
