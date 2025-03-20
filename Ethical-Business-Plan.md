@@ -109,11 +109,11 @@ Cindy Cohn is an expert especially when it comes to digital rights and internet 
 1.C.4.1 OKR 4 Objective and Key Result
 
 Our startup will improve the amount of vulnerabilities that are detected by our application by cutting down on false security alarms and detecting new security issues by 20%. In order to do this, we would want to begin by analyzing the history of security research and get up to speed on the latest technology and to understand what issues are addressing the most users. We can do this by looking at direct competitors such as Black Duck, SonarQube, etc. and finding out what sorts of issues they detect and what kind of analysis we could run on commercial software. We can easily run our software and track how many vulnerabilities we are detecting on a month-to-month basis, acquiring key information that would allow us to plot how many issues we are detecting over time. Once we can find this out, we can analyze the average amount of vulnerabilities detected across a wide range of software products and average it out to find growth. This growth would naturally occur as our startup continues to develop new methods and experiment with new methods to detect issues, such as running tests on the software, doing static and dynamic code analysis, and integrating with other tools that can do some of the work for us in running tools such as fuzz testing scans. Presenting this metric would be to the stakeholders’ interest, as more vulnerabilities detected means more chances for better security in commercial software.
-
+***
 1.C.4.2 OKR 4 Metric(s) with Experiment(s)
 
 The primary metric we will be able to track our OKR in our startup with is gathering the average amount of vulnerabilities detected. This would be achieved by starting to look at once piece of software, running our security test scan on that. Then, we would collect that data across many different scans by different users in different environments and across different sub-industries within commercial software. After that, it would be possible to take a look at what the average growth is in the number of vulnerabilities is across the board and make an informed conclusion about the state of our software.
-
+***
 1.C.4.2 OKR 4 Ethical Impact(s)/Issues(s)
 
 ![image](https://github.com/user-attachments/assets/72335fa5-1d2b-469f-91ad-841bef2bb21f)
@@ -123,12 +123,11 @@ For the corporation, the financial risk of this is very high- tying our growth t
 For the developer, the financial risk is also high because their success is directly tied to how well the software is doing. The privacy risk is similar to the corporation, and so is the conflicting interest risk.
 
 For the end user, the financial risk is quite low as the software will end up detecting whatever it can, and the money will be spent in any case. However, the user is now giving a major privacy risk as the user does not know if the collected security data about their software is being sold online and being used against them. It would be possible to run the software online, but then the software would have no metrics off which to direct its improvement. “Just as a perfectly safe airplane is one with so much strength and redundancy that it’s too heavy to fly, a perfectly secure information system would simply deny access to anyone” [1].
-
-
+***
 1.C.4.4 OKR 4 Ethical Safeguard
 
 The ethical safeguard would be to ensure the fair use of software by automatically detecting the licensing documents of the software, and keeping a record in our security scanning software of whether or not the application being scanned falls under free use. For example, if our scanning software would detect that a given piece of software that the user is requesting to scan has a closed source license, the user should be prompted to confirm the liability of scanning such a software, and in the case where the software can somehow determine with a good amount of confidence that the software should not be scanned, the software should deny it and request technical support. In addition, we would also need significant logging and record-keeping of authorization for running our scanning tool in order to ensure the user had given authorization to run the test and had accepted liability if there was no valid license detected, or the license did not give explicit permission to run such a test. “Without proper authorization, a penetration tester is effectively engaging in unethical hacking. Therefore, obtaining authorization is a crucial step to ensure that penetration testing is conducted ethically and legally. Clear documentation of the testing scope is essential to avoid misunderstandings and ensure that the testing is conducted in a controlled and ethical manner. [2].
-
+***
 
 
 
