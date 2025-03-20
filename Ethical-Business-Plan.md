@@ -14,6 +14,9 @@ Think of a more creative name
 We were inspired by Corellium's purpose--help developers and security teams to test smart devices. That being said, our company wishes to grant a platform where individuals are able to freely and safely commence their testing without having to worry about any violations being made.
 
 ## 1B.3 Purpose/Values/Mission
+Purpose: to provide an accessible and legally compliant platform for developers, security professionals, etc. To test the security of their software.
+Values: we aim to always have respect for intellectual property, abide by any fair use or legal laws, all while enabling security research.
+Mission: not only do we aim to raise security standards in software development, but we also aim to educate the tech community on how to do so efficiently and safely.
 
 ## 1B.4 Key Questions
 1. How can we measure the efficiency/effectiveness of the pen testing software?
