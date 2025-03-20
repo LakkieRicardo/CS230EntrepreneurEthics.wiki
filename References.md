@@ -1,4 +1,4 @@
-# OKR 1 References
+## OKR 1 References
 
 [1] S. Khan, I. Kabanov, Y. Hua, and S. Madnick, “A Systematic Analysis of the Capital One Data Breach: Critical Lessons Learned,” ACM Transactions on Privacy and Security, vol. 26, no. 1, Nov. 2022, doi: https://doi.org/10.1145/3546068.
 
@@ -11,7 +11,7 @@ https://www.cybersaint.io/blog/uber-hack-undisclosed
 
 [2]	“What is Responsible Disclosure?,” Bugcrowd. https://www.bugcrowd.com/resources/guide/what-is-responsible-disclosure/
 
-# OKR 3 References
+## OKR 3 References
 
 [1]	C. Cohn, “Impact Litigation in Action: Building the Caselaw Behind a Win for Free 
 Speech” Electronic Frontier Foundation, Jul. 7, 2022.
@@ -23,7 +23,7 @@ Speech” Electronic Frontier Foundation, Jul. 7, 2022.
 [3] 	“Authors guild v. Google, Inc., no. 13-4829 (2d Cir. 2015),” Justia Law, 
          https://law.justia.com/cases/federal/appellate-courts/ca2/13-4829/13-4829-2015-10-16.html
 
-# OKR 4 References
+## OKR 4 References
 
 [1]	J. M. Borky, T. H. Bradley, “Protecting Information with Cybersecurity” 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7122347/
