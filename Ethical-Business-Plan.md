@@ -1,5 +1,5 @@
 # 1A Company Name
-PTV (Pen Testing Virtualized)
+
 
 # 1B Long-Term Vision Statement
 
