@@ -1,7 +1,5 @@
 # 1A Company Name
-> I can't think of a creative one mate. Went to chatgpt for ideas, got _sentinelX, hackhive, HexaGuard, BuggedOut_ instead.
-
-Think of a more creative name
+PTV (Pen Testing Virtualized)
 
 # 1B Long-Term Vision Statement
 
