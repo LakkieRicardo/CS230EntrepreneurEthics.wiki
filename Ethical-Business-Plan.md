@@ -12,8 +12,7 @@
 
 # 1C Strategy with Ethical Impacts and Ethical Safeguards
 
-test a
-# awd
-awd
-awd
-awd
+1.C.1.1 OKR 1 Objective and Key Result
+1.C.1.2 OKR 1 Metric(s) with Experiment(s)
+1.C.1.2 OKR 1 Ethical Impact(s)/Issues(s)
+1.C.1.4 OKR 1 Ethical Safeguard
