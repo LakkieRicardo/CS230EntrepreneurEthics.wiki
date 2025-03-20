@@ -4,7 +4,7 @@
 Think of a more creative name
 
 # 1B Long-Term Vision Statement
-> optimize the following and turn into a paragraph
+> optimize the following 1B.#'s and turn into a paragraph
 ## 1B.1 Goals
 
 ## 1B.2 Idea Origination
