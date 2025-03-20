@@ -1,7 +1,8 @@
 # 1A Company Name
+I can't think of a creative one mate. Went to chatgpt for ideas, got sentinelX and pentest labs instead.
 
 # 1B Long-Term Vision Statement
-
+> make the following into a paragraph
 ## 1B.1 Goals
 
 ## 1B.2 Idea Origination
