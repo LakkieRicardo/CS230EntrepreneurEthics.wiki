@@ -40,8 +40,17 @@ The metric of our success will be measured by customer adoption and retention. W
 
 1.C.1.2 OKR 1 Ethical Impact(s)/Issues(s)
 
+Our pen testing software presents complex ethical challenges related to data privacy, financial risks, and conflicts of interest. A key concern is ensuring that client vulnerability data remains secure and that security assessments remain objective, free from corporate influence. The Capital One data breach serves as a warning of what can go wrong when sensitive security data is mishandled [1]. To mitigate risks, our company must establish clear ethical guidelines, implement strong encryption protocols, and ensure transparency in security testing practices.
+
 ![image](https://github.com/user-attachments/assets/2d747334-1c69-419c-9a7f-b1b277575e0c)
 
+Customer (Companies using the software): Our customers face high financial risk if a security breach occurs due to a flaw in our software, leading to lawsuits or fines. Their privacy risk is also high, as penetration testing involves handling sensitive business and customer data. There is also a medium conflicting interest risk exists because companies may seek favorable reports for compliance rather than full transparency. Lastly a rights violation could occur if security testing is conducted without their full knowledge or consent.
+
+Our Company: Our company has a high financial risk, as lawsuits or reputation damage from mishandling security data could effectively destroy our business. However, our privacy risk is low if we enforce strict data protection policies. There is a high conflicting interest risk because customers may push for reports that downplay vulnerabilities to protect their reputation. Rights violations are minimal, but ethical concerns could arise if penetration tests are performed without proper legal agreements.
+
+End User (The Company’s Customers): The company’s customers face a low financial risk because they are not directly responsible for penetration testing costs, though they could experience indirect financial harm from data breaches. Their privacy risk is high, as testing could expose personal information such as payment data or health records. They have a low conflicting interest risk since they do not control cybersecurity policies. Though rights violations could be severe if their data is accessed or stored without proper consent.
+
+Regulatory Authorities (Government): Regulatory authorities face low financial and privacy risks since they do not directly store or handle business data. Though they have a moderate conflicting interest risk, as the governmentss may push for security backdoors that weaken cybersecurity while claiming to enhance national security. Rights violations are minimal, but overly restrictive laws could limit companies' ability to conduct effective penetration testing, reducing overall security.
 
 1.C.1.4 OKR 1 Ethical Safeguard
 
@@ -59,6 +68,7 @@ One way to achieve this objective is to optimize the way we approach entering le
 
 ![image](https://github.com/user-attachments/assets/56666ea2-4b5f-4c39-8819-9b02567e64e2)
 
+As we are a penetration testing startup, ethical issues arise when considering the handling of the sensitive data that we work with. If we do discover a potentially exploitable security concern within a company’s software, it is our responsibility to ensure that the data pertaining to any security concern is handled appropriately and with care. If that data was to somehow fall into the wrong hands, it could be devastating to the company and its customers. A real example of sensitive company data falling into the wrong hands, is the 2016 case of Uber getting hacked. The data breach reportedly exposed: “The names and driver’s license numbers of around 600,000 drivers in the United States” [1] and “Personal information including phone numbers, email addresses, and names of 57 million Uber users (drivers described above are included) around the world” [1]. This is why it’s imperative that the data we handle be taken care of properly.
 
 1.C.2.4 OKR 2 Ethical Safeguard
 
@@ -86,6 +96,13 @@ Just a simple metric to ensure that people are not only signing up for the event
 
 ![image](https://github.com/user-attachments/assets/f589671c-c868-4a3d-87bb-1a014bc30a66)
 
+Tech Developers : Tech Developers have mid financial risk because there could be the case that their work be repurposed without consent from the original developer. It’s a bit unlikely that their privacy be at risk especially when working with code, since there aren't many opportunities where the personal information of the developer is needed within the code/software/etc which is why the privacy risk is low. As much as developers are required/encouraged to work alongside one another, due to the chance that their individual work be used without permission, it poses both a high risk for conflicting interest and violation of rights.
+
+Startup Companies : As all startup companies do, they all face high financial risk, especially due to the chance that their ideas could be “stolen” or copied by other people/companies. It’s important to note that there could be risk of privacy and violation of rights when it comes to sharing their idea to other potential investors, should there be proper precautions taken, then their risk would definitely lessen which is why startups have mid privacy risk and violation of rights. When it comes to conflicting interests, it is very high when it comes to startups, because it may feel like just another copy of just another product so it is very important to be unique and original.
+
+Educational Institutions : Educational institutions have low financial risk since cases wherein IP is monetized within Educational institutions is very rare. As for conflicting interests and violation of rights, educational institutions tend to protect themselves and those within them which is why both of these risks are low. However, when it comes to privacy, Educational institutions handle a lot of information–data. If the event happens in which certain people get ahold of these personal/private/academic/sensitive data, then that could be quite catastrophic, which is why the privacy risk is high.
+
+Content Creators : lots of content creators live off of their content being monetized. That being said, if an artist gets their artwork stolen, or if a coder gets their code stolen, then that poses a huge risk to them financially, which is why their financial risk is high. Since content creators tend to be very public, this means that their privacy risk is mid, since their personal information could be exposed without their knowledge.As for conflicting interest, their risk is mid because yes they want to publicize and popularize their work, but like music artists, they want their music to be popular but not be used without their consent.
 
 1.C.3.4 OKR 3 Ethical Safeguard
 
@@ -102,6 +119,12 @@ The primary metric we will be able to track our OKR in our startup with is gathe
 1.C.4.2 OKR 4 Ethical Impact(s)/Issues(s)
 
 ![image](https://github.com/user-attachments/assets/72335fa5-1d2b-469f-91ad-841bef2bb21f)
+
+For the corporation, the financial risk of this is very high- tying our growth to a statistic which is so directly representative to the state of our pentesting software would make it much more difficult to assure stakeholders that our software is doing well. The privacy risk would be low as medium as there is data being collected and stored in our company’s serves, but it would not be about specific security issues. “Scarcely a day passes without a major news report on computer crime or other incident, from things as basic as defacing Web sites to identity theft, crippling virus attacks, diverted bank accounts, ransomware , and compromise of sensitive operational data and intellectual property. Systems with large numbers of users, geographically distributed locations, and networked access are especially vulnerable” [1]. There is an interest to artificially skew this number, so the conflicting interest risk is medium.
+
+For the developer, the financial risk is also high because their success is directly tied to how well the software is doing. The privacy risk is similar to the corporation, and so is the conflicting interest risk.
+
+For the end user, the financial risk is quite low as the software will end up detecting whatever it can, and the money will be spent in any case. However, the user is now giving a major privacy risk as the user does not know if the collected security data about their software is being sold online and being used against them. It would be possible to run the software online, but then the software would have no metrics off which to direct its improvement. “Just as a perfectly safe airplane is one with so much strength and redundancy that it’s too heavy to fly, a perfectly secure information system would simply deny access to anyone” [1].
 
 
 1.C.4.4 OKR 4 Ethical Safeguard
