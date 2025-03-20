@@ -13,7 +13,7 @@
 # 1C Strategy with Ethical Impacts and Ethical Safeguards
 
 test a
-awd
+# awd
 awd
 awd
 awd
