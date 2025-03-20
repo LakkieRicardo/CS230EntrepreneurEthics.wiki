@@ -40,6 +40,7 @@ The metric of our success will be measured by customer adoption and retention. W
 
 1.C.1.2 OKR 1 Ethical Impact(s)/Issues(s)
 
+![image](https://github.com/user-attachments/assets/2d747334-1c69-419c-9a7f-b1b277575e0c)
 
 
 1.C.1.4 OKR 1 Ethical Safeguard
@@ -56,6 +57,7 @@ One way to achieve this objective is to optimize the way we approach entering le
 
 1.C.2.2 OKR 2 Ethical Impact(s)/Issues(s)
 
+![image](https://github.com/user-attachments/assets/56666ea2-4b5f-4c39-8819-9b02567e64e2)
 
 
 1.C.2.4 OKR 2 Ethical Safeguard
@@ -82,6 +84,7 @@ Just a simple metric to ensure that people are not only signing up for the event
 
 1.C.3.2 OKR 3 Ethical Impact(s)/Issues(s)
 
+![image](https://github.com/user-attachments/assets/f589671c-c868-4a3d-87bb-1a014bc30a66)
 
 
 1.C.3.4 OKR 3 Ethical Safeguard
@@ -98,6 +101,7 @@ The primary metric we will be able to track our OKR in our startup with is gathe
 
 1.C.4.2 OKR 4 Ethical Impact(s)/Issues(s)
 
+![image](https://github.com/user-attachments/assets/72335fa5-1d2b-469f-91ad-841bef2bb21f)
 
 
 1.C.4.4 OKR 4 Ethical Safeguard
