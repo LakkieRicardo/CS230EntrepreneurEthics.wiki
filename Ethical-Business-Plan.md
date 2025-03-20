@@ -13,9 +13,8 @@ We were inspired by Corellium's purpose--help developers and security teams to t
 Our purpose is to provide an accessible and legally compliant platform for developers, security professionals, etc. To test the security of their software. We aim to always have respect for intellectual property, abide by any fair use or legal laws, all while enabling security research. The end goal for our company is to raise security standards in software development, but we also aim to educate the tech community on how to do so efficiently and safely.
 
 ## 1B.4 Key Questions
-1. How can we measure the efficiency/effectiveness of the pen testing software?
-2. Is it possible to incorporate the use of AI to further improve the quality of our product/s?
-> more questions
+We try to tackle questions such as: How can we measure the effectiveness of our pen testing software? How efficient is it? Seeing as AI is getting more popular and smarter as time passes, is it possible to incorporate AI to further improve the quality of our product/s? 
+
 # 1C Strategy with Ethical Impacts and Ethical Safeguards
 
 ## 1.C.1.1 OKR 1 Objective and Key Result
