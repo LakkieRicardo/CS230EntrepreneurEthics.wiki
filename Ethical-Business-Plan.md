@@ -1,12 +1,14 @@
 # 1A Company Name
-I can't think of a creative one mate. Went to chatgpt for ideas, got sentinelX and pentest labs instead.
+> I can't think of a creative one mate. Went to chatgpt for ideas, got _sentinelX, hackhive, HexaGuard, and, BuggedOut_ instead.
+
+Think of a more creative name
 
 # 1B Long-Term Vision Statement
-> make the following into a paragraph
+> optimize the following and turn into a paragraph
 ## 1B.1 Goals
 
 ## 1B.2 Idea Origination
-
+We were inspired by Corellium's purpose--help developers and security teams to test smart devices. That being said, our company wishes to grant a platform where individuals are able to freely and safely commence their testing without having to worry about any violations being made.
 ## 1B.3 Purpose/Values/Mission
 
 ## 1B.4 Key Questions
