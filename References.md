@@ -1,12 +1,14 @@
 # OKR 1 References
 
 [1] S. Khan, I. Kabanov, Y. Hua, and S. Madnick, “A Systematic Analysis of the Capital One Data Breach: Critical Lessons Learned,” ACM Transactions on Privacy and Security, vol. 26, no. 1, Nov. 2022, doi: https://doi.org/10.1145/3546068.
+
 [2] D. Solove, “A Taxonomy of Privacy,” GW Law Faculty Publications & Other Works, Jan. 2006,  https://scholarship.law.gwu.edu/faculty_publications/921/
 
 # OKR 2 References
 
 [1]	A. Furneaux, “What to Learn From Uber’s 2016 Data Breach... That The Company Just Disclosed This Month,” www.cybersaint.io, Jan. 04, 2018. 
 https://www.cybersaint.io/blog/uber-hack-undisclosed
+
 [2]	“What is Responsible Disclosure?,” Bugcrowd. https://www.bugcrowd.com/resources/guide/what-is-responsible-disclosure/
 
 # OKR 3 References
