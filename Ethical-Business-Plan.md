@@ -4,18 +4,19 @@
 Think of a more creative name
 
 # 1B Long-Term Vision Statement
-> optimize the following 1B.#'s and turn into a paragraph
+
 ## 1B.1 Goals
 1. Ensure Ease of Use and Compatibility, grant a platform for developers and likeminded people to test the security of their software.
 2. Provide an Accessible Security Testing Platform, allow for testing to happen even when using the standard computer 
 3. Maintain Legal and Ethical Compliance, how safely test the software without breaching any laws 
-> can add a couple more goals
+
 ## 1B.2 Idea Origination
 We were inspired by Corellium's purpose--help developers and security teams to test smart devices. That being said, our company wishes to grant a platform where individuals are able to freely and safely commence their testing without having to worry about any violations being made.
+
 ## 1B.3 Purpose/Values/Mission
 
 ## 1B.4 Key Questions
-1. How can we measure the efficieny/effectiveness of the pen testing software?
+1. How can we measure the efficiency/effectiveness of the pen testing software?
 2. Is it possible to incorporate the use of AI to further improve the quality of our product/s?
 > more questions
 # 1C Strategy with Ethical Impacts and Ethical Safeguards
