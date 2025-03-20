@@ -15,7 +15,9 @@ We were inspired by Corellium's purpose--help developers and security teams to t
 ## 1B.3 Purpose/Values/Mission
 
 ## 1B.4 Key Questions
-
+1. How can we measure the efficieny/effectiveness of the pen testing software?
+2. Is it possible to incorporate the use of AI to further improve the quality of our product/s?
+> more questions
 # 1C Strategy with Ethical Impacts and Ethical Safeguards
 
 1.C.1.1 OKR 1 Objective and Key Result
