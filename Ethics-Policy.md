@@ -11,7 +11,9 @@
 
 short Bio: co-founder & ceo of vmware (1998-2008), board director of google & ceo of google cloud (2015-2019)
 VMware is a company best known for pioneering virtualization, considering our company aims to create a virtual software allowing people to pen test, Greene would be an individual who would have plenty of experience regarding that matter.
+
 * Katie Moussouris
 
 short Bio: created the bug bounty program at Microsoft, directly involved in creating the U.S. Department of Defense's first bug bounty program for hackers, served as Chief Policy Officer at HackerOne--vulnerability disclosure company. Her ongoing work right now is advocating responsible security research. Considering one of our company's goals is to allow a platform for people to do security research on, Moussouris is a great individual for this.
+
 * 
