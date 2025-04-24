@@ -21,4 +21,6 @@ VMware is a company best known for pioneering virtualization, considering our co
 
 short Bio: created the bug bounty program at Microsoft, directly involved in creating the U.S. Department of Defense's first bug bounty program for hackers, served as Chief Policy Officer at HackerOne--vulnerability disclosure company. Her ongoing work right now is advocating responsible security research. Considering one of our company's goals is to allow a platform for people to do security research on, Moussouris is a great individual for this.
 
-* 
+* Shikhil Sharma
+
+short bio: Co-founder of Astra security, website security suite that comes with a firewall, malware scanner, security audits, etc. Very likeminded considering our company is also a pen testing company and according to Sharma, "competitors are a sign of a healthy market".
