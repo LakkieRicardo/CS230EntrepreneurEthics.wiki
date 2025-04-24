@@ -7,7 +7,7 @@
 * Ethical Pen Testing: ExploPhish ensures that simulated attacks with our software and tools will never cause real damage to the system or user’s privacy. We believe in only constructive outcomes with our testing and should never cause harm.
 
 # 3B Board
-* Diane Greene
+* Diane Greene:
 
 short Bio: co-founder & ceo of vmware (1998-2008), board director of google & ceo of google cloud (2015-2019)
 VMware is a company best known for pioneering virtualization, considering our company aims to create a virtual software allowing people to pen test, Greene would be an individual who would have plenty of experience regarding that matter.
