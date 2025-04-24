@@ -6,10 +6,10 @@
 
 ## OKR 2 References
 
-[1]	A. Furneaux, “What to Learn From Uber’s 2016 Data Breach... That The Company Just Disclosed This Month,” www.cybersaint.io, Jan. 04, 2018. 
+[3]	A. Furneaux, “What to Learn From Uber’s 2016 Data Breach... That The Company Just Disclosed This Month,” www.cybersaint.io, Jan. 04, 2018. 
 https://www.cybersaint.io/blog/uber-hack-undisclosed
 
-[2]	“What is Responsible Disclosure?,” Bugcrowd. https://www.bugcrowd.com/resources/guide/what-is-responsible-disclosure/
+[4]	“What is Responsible Disclosure?,” Bugcrowd. https://www.bugcrowd.com/resources/guide/what-is-responsible-disclosure/
 
 ## OKR 3 References
 
