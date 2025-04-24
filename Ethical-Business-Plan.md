@@ -4,7 +4,7 @@ ExploPhish - Exploit phishing
 # 1B Long-Term Vision Statement
 
 ## 1B.1 Goals
-One of our goals is to Ensure Ease of Use and Compatibility, grant a platform for developers and likeminded people to test the security of their software. In addition to that, we aim to Provide an Accessible Security Testing Platform, allow for testing to happen even when using the standard computer. Not to mention we must do all prior, while Maintaining Legal and Ethical Compliance, how safely test the software without breaching any laws 
+One of our goals is to Ensure Ease of Use and Compatibility, grant a platform for developers and likeminded people to test the security of their software. In addition to that, we aim to Provide an Accessible Security Testing Platform, allow for testing to happen even when using the standard computer. Not to mention we must do all prior, while Maintaining Legal and Ethical Compliance, how safely test the software without breaching any laws. We also aim to position ourselves as a leading provider of penetration testing solutions by earning strong trusted reviews from companies, As part of our mission, we actively promote the importance of fair use and intellectual property (IP) awareness across the tech community.
 
 ## 1B.2 Idea Origination
 We were inspired by Corellium's purpose--help developers and security teams to test smart devices. That being said, our company wishes to grant a platform where individuals are able to freely and safely commence their testing without having to worry about any violations being made.
