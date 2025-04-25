@@ -18,8 +18,7 @@ Greene was a board director of google & CEO of google cloud (2015-2019) and is t
 
 * Katie Moussouris
 
-Moussouris is widely known for her past work regarding bug bounty programs and vulnerability disclosure.
-short Bio: created the bug bounty program at Microsoft, directly involved in creating the U.S. Department of Defense's first bug bounty program for hackers, served as Chief Policy Officer at HackerOne--vulnerability disclosure company. Her ongoing work right now is advocating responsible security research. Considering one of our company's goals is to allow a platform for people to do security research on, Moussouris is a great individual for this.
+Moussouris is widely recognized for her groundbreaking work in establishing bug bounty programs and shaping the modern landscape of vulnerability disclosure. Her approach—offering incentives to independent security researchers who responsibly report system vulnerabilities—has proven to be both innovative and highly effective. We in ExploPhish think that this is an interesting course of action, but at the same time, it is quite ingenious. Her current work is advocating responsible security research which aligns strongly with our own mission. Because of this, we fully support her efforts, as we believe in creating accessible, educational opportunities for those entering the cybersecurity field. By promoting ethical research and providing a safe environment to practice and learn, we aim to continue the work Moussouris helped pioneer and push it even further.
 
 * Shikhil Sharma
 
