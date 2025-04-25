@@ -31,9 +31,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC7122347/
 [9]	J. Gillam, “What are the ethical and legal considerations for penetration testing?”
 https://www.secureideas.com/knowledge/what-are-the-ethical-and-legal-considerations-for-penetration-testing
 
-h
-***
-h
+##
 
 [10] IBM, “VMware,” Ibm.com, Oct. 15, 2021. https://www.ibm.com/think/topics/vmware
 ‌
