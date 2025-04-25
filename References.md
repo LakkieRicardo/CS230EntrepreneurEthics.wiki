@@ -35,5 +35,6 @@ https://www.secureideas.com/knowledge/what-are-the-ethical-and-legal-considerati
 
 [10] IBM, “VMware,” Ibm.com, Oct. 15, 2021. https://www.ibm.com/think/topics/vmware
 ‌
-
+[11]R. Bastiaansen and R. Lanigan, “What is VMware and How Does it Work?,” SearchVMware, Dec. 2019. https://www.techtarget.com/searchvmware/definition/VMware
+‌
 
