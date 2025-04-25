@@ -39,5 +39,5 @@ https://www.secureideas.com/knowledge/what-are-the-ethical-and-legal-considerati
  
 [12] K. Lange, “Bug Bounty Programs Explained: Proactively Finding Bugs for Enhanced Security,” Splunk-Blogs, May 10, 2023. https://www.splunk.com/en_us/blog/learn/bug-bounty-programs.html
 ‌
+
 [13]S. Sharma, “Shikhil Sharma - Founder at Astra Security | The Org,” THE ORG, 2016. https://theorg.com/org/astra-security/org-chart/shikhil-sharma .
-‌
