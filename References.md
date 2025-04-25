@@ -32,11 +32,11 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC7122347/
 https://www.secureideas.com/knowledge/what-are-the-ethical-and-legal-considerations-for-penetration-testing
 
 ##
-
+ 
 [10] IBM, “VMware,” Ibm.com, Oct. 15, 2021. https://www.ibm.com/think/topics/vmware
-‌
+ 
 [11] R. Bastiaansen and R. Lanigan, “What is VMware and How Does it Work?,” SearchVMware, Dec. 2019. https://www.techtarget.com/searchvmware/definition/VMware
-‌
+ 
 [12] K. Lange, “Bug Bounty Programs Explained: Proactively Finding Bugs for Enhanced Security,” Splunk-Blogs, May 10, 2023. https://www.splunk.com/en_us/blog/learn/bug-bounty-programs.html
 ‌
 
