@@ -14,11 +14,11 @@
 # 3B Board
 * Diane Greene
 
-short Bio: co-founder & ceo of vmware (1998-2008), board director of google & ceo of google cloud (2015-2019)
-VMware is a company best known for pioneering virtualization, considering our company aims to create a virtual software allowing people to pen test, Greene would be an individual who would have plenty of experience regarding that matter.
+Greene was a board director of google & CEO of google cloud (2015-2019) and is the co-founder & CEO of VMware (1998-2008), VMware develops virtualization software products, and it was also one of the pioneers in this field. Virtualization allows for hardware elements of a single computer such as its processors, memory, etc. to be divided into virtual machines that then runs its own operating system. As a result, this allows professionals/educators to test the security of their systems without having any real risk. With this in mind, since some of our company's objectives align with what VMware has accomplished, we believe that Greene's expertise and knowledge would be something that would positively affect our vision and our company as a whole.
 
 * Katie Moussouris
 
+Moussouris is widely known for her past work regarding bug bounty programs and vulnerability disclosure.
 short Bio: created the bug bounty program at Microsoft, directly involved in creating the U.S. Department of Defense's first bug bounty program for hackers, served as Chief Policy Officer at HackerOne--vulnerability disclosure company. Her ongoing work right now is advocating responsible security research. Considering one of our company's goals is to allow a platform for people to do security research on, Moussouris is a great individual for this.
 
 * Shikhil Sharma
