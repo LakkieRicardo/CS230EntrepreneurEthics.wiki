@@ -22,6 +22,6 @@ Moussouris is widely recognized for her groundbreaking work in establishing bug 
 
 * Shikhil Sharma
 
-Shikhil Sharma is the co-founder and CEO of Astra Security, a company that focuses on simplifying cybersecurity through automated and continuous security testing. With a background in ethical hacking and a strong passion for making security accessible to developers, Sharma has helped shape Astra into a platform that balances automation with deep, manual expertise. His work revolves around making penetration testing more approachable, efficient, and integrated into the software development lifecycle—an approach that resonates strongly with what we’re building at ExploPhish.
+Shikhil Sharma is the co-founder and CEO of Astra Security, a company that focuses on simplifying cybersecurity through automated and continuous security testing. With a background in ethical hacking and a strong passion for making security accessible to developers, Sharma has helped shape Astra into a platform that balances automation with deep, manual expertise. His work revolves around making penetration testing more approachable, and efficient—something that ExploPhish hopes to achieve. Sharma said it himself, "Competitors are a sign of a healthy market".
 
 short bio: Co-founder of Astra security, website security suite that comes with a firewall, malware scanner, security audits, etc. Very likeminded considering our company is also a pen testing company and according to Sharma, "competitors are a sign of a healthy market".
