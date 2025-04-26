@@ -35,3 +35,6 @@ https://www.secureideas.com/knowledge/what-are-the-ethical-and-legal-considerati
 
 [14 ]“Shikhil Sharma of Astra Security Sharing His Success Story,” WPfounders, Sep. 04, 2024. https://wpfounders.com/wordpress-plugin/shikhil-sharma-astra-security/ .
 
+‌[15] ACM, "ACM Code of Ethics and Professional Conduct," Association for Computing Machinery, Jun. 22, 2018. [Online]. Available: https://ethics.acm.org/code-of-ethics/.
+
+
