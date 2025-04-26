@@ -14,7 +14,7 @@
 # 3B Board
 * Diane Greene
 
-Greene was a board director of google & CEO of google cloud (2015-2019) and is the co-founder & CEO of VMware (1998-2008), VMware develops virtualization software products, and it was also one of the pioneers in this field. Virtualization allows for hardware elements of a single computer such as its processors, memory, etc. to be divided into virtual machines that then runs its own operating system. As a result, this allows professionals/educators to test the security of their systems without having any real risk. With this in mind, since some of our company's objectives align with what VMware has accomplished, we believe that Greene's expertise and knowledge would be something that would positively affect our vision and our company as a whole.
+Greene was a board director of google & CEO of google cloud (2015-2019) and is the co-founder & CEO of VMware (1998-2008), VMware develops virtualization software products, and it was also one of the pioneers in this field. Virtualization allows for hardware elements of a single computer such as its processors, memory, etc. to be divided into virtual machines that then runs its own operating system. As a result, this allows professionals/educators to test the security of their systems without having any real risk. With this in mind, since some of our company's objectives align with what VMware has accomplished, we believe that Greene's expertise and knowledge would be something that would positively affect our vision and our company as a whole. Her approach reflects the ACM principle to 'ensure that the public good is the central concern during all professional computing work,' making her a strong fit for guiding our mission
 
 * Katie Moussouris
 
